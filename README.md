@@ -1,12 +1,14 @@
 # Step Stool
 
-**A Dalamud plugin for FINAL FANTASY XIV that brings out a step stool, so you can finally be tall.** Made by Husk & Bone.
+**A joke plugin for FINAL FANTASY XIV that makes fun of the height meta.** Made by Husk & Bone.
+
+> ### This is a joke.
+> It exists to make fun of people who take the height thing way too seriously.
 
 ![Six step stools: painted roses, rose china mosaic, metal, black, moon and stars, and pastel moon and stars](images/looks.png)
 
-**Yes, this is a joke.** The height meta has gotten ridiculous. Somewhere along the way, girls started standing on
-little boxes just to keep up with it, which is a bit silly and more than a bit infantilizing. So here's the honest
-version: if you need the height that badly, get a step stool.
+The height meta has gotten ridiculous. Somewhere along the way, girls started standing on little boxes just to keep up
+with it, which is silly and infantilizing. So if you need to be tall that badly, here: get a step stool.
 
 You pull it out, climb it one step at a time, and stand up there as if nothing happened. Your own idles, poses and dances
 keep playing on top. It's a joke, but it's a joke that works.
