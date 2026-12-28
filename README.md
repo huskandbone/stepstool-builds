@@ -13,6 +13,10 @@ with it, which is silly and infantilizing. So if you need to be tall that badly,
 You pull it out, climb it one step at a time, and stand up there as if nothing happened. Your own idles, poses and dances
 keep playing on top. It's a joke, but it's a joke that works.
 
+There's a sticker under the top step, for everyone looking up at you:
+
+![Under the top step, a sticker reads: This is a joke. People, stop being 12 feet tall.](images/sticker.png)
+
 ## What you need
 
 - FINAL FANTASY XIV started through XIVLauncher, with Dalamud (API 15)
@@ -30,11 +34,11 @@ keep playing on top. It's a joke, but it's a joke that works.
    ```
 
 3. Type `/xlplugins`, search for **Step Stool**, and press **Install**.
-4. The Step Stool window opens by itself. Press **Install the stool**: it downloads the stool mod (39 MB), gives it to
+4. The Step Stool window opens by itself. Press **Install the stool**: it downloads the stool mod (38 MB), gives it to
    Penumbra and switches it on.
 
 Would you rather install the mod yourself? Get
-[StepStool-mod-1.0.0.pmp](https://github.com/huskandbone/stepstool-builds/raw/main/StepStool-mod-1.0.0.pmp) and drop it
+[StepStool-mod-1.1.0.pmp](https://github.com/huskandbone/stepstool-builds/raw/main/StepStool-mod-1.1.0.pmp) and drop it
 into Penumbra.
 
 ## Using it
@@ -51,6 +55,7 @@ Press **Bring out the stool and climb up**. That's it.
 
 - **Change size or look** while you're up there and you climb down, swap stools and climb back up.
 - **Walked off by accident?** Stay close and press **Climb back on**.
+- **A newer stool?** The window says so. Press **Update the stool** and it's swapped in. Your settings stay.
 - **Your look:** the window follows LE-C UI's look if you use it. Otherwise pick one with the palette button at the top.
 
 | Command | What it does |
