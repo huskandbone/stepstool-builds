@@ -4,9 +4,12 @@
 
 ![Six step stools: painted roses, rose china mosaic, metal, black, moon and stars, and pastel moon and stars](images/looks.png)
 
-We've all seen people standing on boxes to match their very tall friends in photos. This is the honest version. You pull
-out a step stool, climb it one step at a time, and stand up there as if nothing happened. Your own idles, poses and
-dances keep playing on top.
+**Yes, this is a joke.** The height meta has gotten ridiculous. Somewhere along the way, girls started standing on
+little boxes just to keep up with it, which is a bit silly and more than a bit infantilizing. So here's the honest
+version: if you need the height that badly, get a step stool.
+
+You pull it out, climb it one step at a time, and stand up there as if nothing happened. Your own idles, poses and dances
+keep playing on top. It's a joke, but it's a joke that works.
 
 ## What you need
 
