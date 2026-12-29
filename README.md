@@ -34,16 +34,16 @@ There's a sticker under the top step, for everyone looking up at you:
    ```
 
 3. Type `/xlplugins`, search for **Step Stool**, and press **Install**.
-4. The Step Stool window opens by itself. Press **Install the stool**: it downloads the stool mod (38 MB), gives it to
+4. The Step Stool window opens by itself. Press **Install the stool**: it downloads the stool mod (39 MB), gives it to
    Penumbra and switches it on.
 
 Would you rather install the mod yourself? Get
-[StepStool-mod-1.1.0.pmp](https://github.com/huskandbone/stepstool-builds/raw/main/StepStool-mod-1.1.0.pmp) and drop it
+[StepStool-mod-1.2.0.pmp](https://github.com/huskandbone/stepstool-builds/raw/main/StepStool-mod-1.2.0.pmp) and drop it
 into Penumbra.
 
 ## Using it
 
-<img src="images/window.png" alt="The Step Stool window, with buttons to climb, three sizes and six looks" width="360">
+<img src="images/window.png" alt="The Step Stool window, with buttons to climb, three sizes, four widths and six looks" width="360">
 
 Press **Bring out the stool and climb up**. That's it.
 
@@ -53,7 +53,12 @@ Press **Bring out the stool and climb up**. That's it.
 | Medium | 3 | 33 inches (84 cm) |
 | Large | 4 | 47 inches (120 cm) |
 
-- **Change size or look** while you're up there and you climb down, swap stools and climb back up.
+**How wide** is up to the stool: **Fits you** picks a wider one for bigger bodies, and you can pick one yourself. It never
+gets taller, only wider.
+
+![The same step stool in four widths: normal, wide, extra wide and giant](images/widths.png)
+
+- **Change size, width or look** while you're up there and you climb down, swap stools and climb back up.
 - **Walked off by accident?** Stay close and press **Climb back on**.
 - **A newer stool?** The window says so. Press **Update the stool** and it's swapped in. Your settings stay.
 - **Your look:** the window follows LE-C UI's look if you use it. Otherwise pick one with the palette button at the top.
@@ -66,6 +71,8 @@ Press **Bring out the stool and climb up**. That's it.
 | `/stool back` | Climbs back on after you walked off |
 | `/stool away` | Puts the stool away |
 | `/stool size 1` to `3` | Picks a size |
+| `/stool width 1` to `4` | Picks a width: normal, wide, extra wide or giant |
+| `/stool width fit` | Picks the width that fits you |
 | `/stool look 1` to `6` | Picks a look |
 
 ## Good to know
